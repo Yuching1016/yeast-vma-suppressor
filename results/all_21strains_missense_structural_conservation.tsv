@@ -1,0 +1,7 @@
+Strain	Gene	ORF	UniProt_Acc	Mutation	VAF	Domain_Context	Orthologs_Found	Conserved_Taxa	Saccharomycetaceae_Conservation_Pct	AlphaFold_pLDDT	Local_11aa_pLDDT	CA_Contacts_10A	Structural_Assessment
+VPH2_S1/S2	BEM2	YER155C	P39960	p.Tyr2048Cys	100.0%	Rho1-GAP Catalytic Core (aa 1950–2150)	6/6	6/6	100.0%	88.8	85.6	13	Structured Core / High-Confidence Driver
+VMA4_S1	ROX1	YPR065W	P25042	p.His75Asn	100.0%	HMG-Box DNA-Binding Domain (aa 9–85)	4/6	4/6	66.7%	98.3	97.8	13	Structured Core / High-Confidence Driver
+VMA11_S	CBP1	YJL209W	P07252	p.Asp199Tyr	78.7%	PPR RNA-Binding Repeat Core	4/6	4/6	66.7%	89.9	89.9	15	Structured Core / High-Confidence Driver
+VMA6_S3	RAV1	YJR033C	P47104	p.Thr322Asn	100.0% (anc. 66%)	N-terminal WD40 Beta-Propeller Region	6/6	4/6	66.7%	61.1	65.0	13	Folded Domain Boundary / Moderate Impact
+VMA4_S1	PKH2	YOL100W	Q12236	p.His511Asp	100.0%	C-terminal Regulatory Linker (post-kinase)	4/6	4/6	66.7%	39.0	36.6	0	Disordered / Flexible Linker (Likely Passenger)
+VMA22_S	BUD27	YFL023W	P43573	p.Thr529Ile	54.4% (2n)	RPB5-Interacting Chaperone Region	4/6	3/6	50.0%	34.9	37.0	2	Disordered / Flexible Linker (Likely Passenger)

@@ -1,0 +1,87 @@
+category	term	number_of_genes	number_of_genes_in_background	ncbiTaxonId	inputGenes	preferredNames	p_value	fdr	description
+COMPARTMENTS	GOCC:0016471	6	17	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	8.53e-13	2.51e-10	Vacuolar proton-transporting V-type ATPase complex
+COMPARTMENTS	GOCC:0000139	6	110	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	1.31e-07	1.44e-05	Golgi membrane
+COMPARTMENTS	GOCC:0000221	3	8	4932	VMA2,VMA5,VMA4	VMA2,VMA5,VMA4	6.5e-07	5.22e-05	Vacuolar proton-transporting V-type ATPase, V1 domain
+COMPARTMENTS	GOCC:0000220	3	9	4932	VMA6,STV1,VMA11	VMA6,STV1,VMA11	9.73e-07	6.15e-05	Vacuolar proton-transporting V-type ATPase, V0 domain
+COMPARTMENTS	GOCC:0005773	7	335	4932	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	6.27e-06	0.00035	Vacuole
+COMPARTMENTS	GOCC:0000323	6	243	4932	VMA2,VMA5,VMA6,FET4,VMA4,VMA11	VMA2,VMA5,VMA6,FET4,VMA4,VMA11	1.38e-05	0.00068	Lytic vacuole
+COMPARTMENTS	GOCC:0098852	5	153	4932	VMA2,VMA5,VMA6,VMA4,VMA11	VMA2,VMA5,VMA6,VMA4,VMA11	2.23e-05	0.001	Lytic vacuole membrane
+COMPARTMENTS	GOCC:0000324	5	189	4932	VMA2,VMA5,VMA6,VMA4,VMA11	VMA2,VMA5,VMA6,VMA4,VMA11	6.17e-05	0.0027	Fungal-type vacuole
+COMPARTMENTS	GOCC:0000329	4	132	4932	VMA2,VMA5,VMA6,VMA4	VMA2,VMA5,VMA6,VMA4	0.00023	0.0093	Fungal-type vacuole membrane
+Process	GO:0007035	8	29	4932	VMA2,VMA22,RAV1,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA22,RAV1,VMA5,VMA6,STV1,VMA4,VMA11	6.07e-16	1.11e-12	Vacuolar acidification
+Process	GO:0048388	6	16	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	5.53e-13	2.88e-10	Endosomal lumen acidification
+Process	GO:0061795	6	16	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	5.53e-13	2.88e-10	Golgi lumen acidification
+Process	GO:0098662	7	173	4932	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	7.06e-08	1.6e-05	Inorganic cation transmembrane transport
+Process	GO:0065007	14	1848	4932	VMA2,BUD27,VMA22,CBP1,RAV1,VMA5,VMA6,YAP1,STV1,PKH2,WHI2,VMA4,VMA11,ROX1	VMA2,BUD27,VMA22,CBP1,RAV1,VMA5,VMA6,YAP1,STV1,PKH2,WHI2,VMA4,VMA11,ROX1	1.16e-06	0.00016	Biological regulation
+Process	GO:0006810	11	1319	4932	VMA2,RAV1,VMA5,VMA6,STV1,FET4,PKH2,WHI2,VMA4,APL5,VMA11	VMA2,RAV1,VMA5,VMA6,STV1,FET4,PKH2,WHI2,VMA4,APL5,VMA11	3.15e-05	0.0041	Transport
+Process	GO:0070072	2	9	4932	VMA22,RAV1	VMA22,RAV1	0.0002	0.0217	Vacuolar proton-transporting V-type ATPase complex assembly
+Component	GO:0016471	6	17	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	8.53e-13	2.66e-10	Vacuolar proton-transporting V-type ATPase complex
+Component	GO:0000221	3	8	4932	VMA2,VMA5,VMA4	VMA2,VMA5,VMA4	6.5e-07	5.52e-05	Vacuolar proton-transporting V-type ATPase, V1 domain
+Component	GO:0000220	3	9	4932	VMA6,STV1,VMA11	VMA6,STV1,VMA11	9.73e-07	7e-05	Vacuolar proton-transporting V-type ATPase, V0 domain
+Component	GO:0000139	6	181	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	2.5e-06	0.00016	Golgi membrane
+Component	GO:0005794	7	320	4932	VMA2,VMA5,VMA6,STV1,VMA4,APL5,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,APL5,VMA11	4.62e-06	0.00027	Golgi apparatus
+Component	GO:0000329	6	223	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	8.39e-06	0.00043	Fungal-type vacuole membrane
+Component	GO:0098796	7	352	4932	VMA2,VMA5,VMA6,STV1,VMA4,APL5,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,APL5,VMA11	8.71e-06	0.00043	Membrane protein complex
+Component	GO:0000324	7	451	4932	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	4.42e-05	0.0018	Fungal-type vacuole
+Component	GO:0098588	7	664	4932	VMA2,VMA5,VMA6,STV1,VMA4,APL5,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,APL5,VMA11	0.00051	0.0192	Bounding membrane of organelle
+Component	GO:0032991	12	2192	4932	VMA2,BUD27,VMA22,RAV1,VMA5,VMA6,YAP1,STV1,WHI2,VMA4,APL5,VMA11	VMA2,BUD27,VMA22,RAV1,VMA5,VMA6,YAP1,STV1,WHI2,VMA4,APL5,VMA11	0.00075	0.0271	Protein-containing complex
+Function	GO:0046961	6	22	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	5.11e-12	2.78e-09	Proton-transporting ATPase activity, rotational mechanism
+Function	GO:0022890	7	163	4932	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	4.68e-08	9.56e-06	Inorganic cation transmembrane transporter activity
+Function	GO:0008324	7	167	4932	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	5.53e-08	1e-05	Monoatomic cation transmembrane transporter activity
+Keyword	KW-0375	6	36	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	1.31e-10	4.69e-08	Hydrogen ion transport
+Keyword	KW-0406	7	118	4932	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,FET4,VMA4,VMA11	4.89e-09	8.76e-07	Ion transport
+Keyword	KW-0813	9	868	4932	VMA2,RAV1,VMA5,VMA6,STV1,FET4,VMA4,APL5,VMA11	VMA2,RAV1,VMA5,VMA6,STV1,FET4,VMA4,APL5,VMA11	5.44e-05	0.0065	Transport
+Keyword	KW-0926	5	200	4932	VMA2,VMA5,VMA6,VMA4,VMA11	VMA2,VMA5,VMA6,VMA4,VMA11	8.08e-05	0.0072	Vacuole
+KEGG	sce04145	6	34	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	9.07e-11	1.23e-08	Phagosome
+KEGG	sce04142	5	26	4932	RAV1,VMA6,STV1,APL5,VMA11	RAV1,VMA6,STV1,APL5,VMA11	2.68e-09	1.82e-07	Lysosome
+KEGG	sce00190	6	79	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	1.77e-08	8.01e-07	Oxidative phosphorylation
+PMID	PMID:29473670	6	17	4932	VMA2,VMA22,VMA5,VMA6,VMA4,VMA11	VMA2,VMA22,VMA5,VMA6,VMA4,VMA11	8.53e-13	9.02e-08	(2018) Some assembly required: Contributions of Tom Stevens lab to the V-ATPase field.
+PMID	PMID:38589611	7	45	4932	VMA2,RAV1,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,RAV1,VMA5,VMA6,STV1,VMA4,VMA11	4.6e-12	2.43e-07	(2024) Yeast TLDc domain proteins regulate assembly state and subcellular localization of the V-ATPase.
+PMID	PMID:19144191	6	25	4932	VMA2,VMA22,VMA6,STV1,VMA4,VMA11	VMA2,VMA22,VMA6,STV1,VMA4,VMA11	1.21e-11	3.19e-07	(2009) Combining chemical genomics screens in yeast to reveal spectrum of effects of chemical inhibition of sphingolipid biosynthesis.
+PMID	PMID:17107617	7	50	4932	VMA22,RAV1,VMA5,VMA6,VMA4,APL5,VMA11	VMA22,RAV1,VMA5,VMA6,VMA4,APL5,VMA11	1.01e-11	3.19e-07	(2006) Systematic screening of polyphosphate (poly P) levels in yeast mutant cells reveals strong interdependence with primary metabolism.
+PMID	PMID:24708151	6	31	4932	VMA2,RAV1,VMA6,STV1,VMA4,VMA11	VMA2,RAV1,VMA6,STV1,VMA4,VMA11	4.98e-11	1.05e-06	(2014) A functional screen for copper homeostasis genes identifies a pharmacologically tractable cellular system.
+PMID	PMID:23060147	5	14	4932	VMA2,VMA22,RAV1,VMA6,VMA4	VMA2,VMA22,RAV1,VMA6,VMA4	8.29e-11	1.46e-06	(2012) SAMNet: a network-based approach to integrate multi-dimensional high throughput datasets.
+PMID	PMID:36422040	5	17	4932	VMA2,VMA5,VMA6,VMA4,VMA11	VMA2,VMA5,VMA6,VMA4,VMA11	2.55e-10	3.85e-06	(2022) Subunit C of V-ATPase-VmaC Is Required for Hyphal Growth and Conidiation in A. fumigatus by Affecting Vacuolar Calcium Homeostasis and Cell Wall Integration.
+PMID	PMID:23977017	6	43	4932	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA5,VMA6,STV1,VMA4,VMA11	4.06e-10	5.37e-06	(2013) Whole genome duplication and enrichment of metal cation transporters revealed by de novo genome sequencing of extremely halotolerant black yeast Hortaea werneckii.
+PMID	PMID:20418956	5	20	4932	VMA2,VMA5,VMA6,VMA4,VMA11	VMA2,VMA5,VMA6,VMA4,VMA11	6.36e-10	7.48e-06	(2010) High-content, image-based screening for drug targets in yeast.
+PMID	PMID:34956142	5	27	4932	VMA2,VMA5,VMA6,VMA4,VMA11	VMA2,VMA5,VMA6,VMA4,VMA11	3.28e-09	2.67e-05	(2021) The Importance of Vacuolar Ion Homeostasis and Trafficking in Hyphal Development and Virulence in Candida albicans.
+PMID	PMID:32066383	6	60	4932	VMA2,VMA22,VMA5,VMA6,VMA4,VMA11	VMA2,VMA22,VMA5,VMA6,VMA4,VMA11	3.26e-09	2.67e-05	(2020) Genome-wide identification for genes involved in sodium dodecyl sulfate toxicity in Saccharomyces cerevisiae.
+PMID	PMID:31189779	4	9	4932	VMA5,VMA6,VMA4,VMA11	VMA5,VMA6,VMA4,VMA11	2.88e-09	2.67e-05	(2019) Vacuolar-type ATPase: A proton pump to lysosomal trafficking.
+PMID	PMID:1491234	4	9	4932	VMA2,VMA5,VMA6,VMA11	VMA2,VMA5,VMA6,VMA11	2.88e-09	2.67e-05	(1992) Molecular genetics of the yeast vacuolar H(+)-ATPase.
+PMID	PMID:27519690	5	29	4932	VMA2,VMA5,VMA6,VMA4,VMA11	VMA2,VMA5,VMA6,VMA4,VMA11	4.81e-09	3.64e-05	(2016) Systematic identification of genes involved in metabolic acid stress resistance in yeast and their potential as cancer targets.
+PMID	PMID:24307682	4	12	4932	VMA2,RAV1,VMA5,STV1	VMA2,RAV1,VMA5,STV1	1.13e-08	7.27e-05	(2014) The RAVE complex is an isoform-specific V-ATPase assembly factor in yeast.
+PMID	PMID:20230615	6	73	4932	VMA2,VMA6,YAP1,VMA4,VMA11,ROX1	VMA2,VMA6,YAP1,VMA4,VMA11,ROX1	1.09e-08	7.27e-05	(2010) Characterizing regulatory path motifs in integrated networks using perturbational data.
+PMID	PMID:8416931	3	3	4932	VMA22,VMA5,VMA4	VMA22,VMA5,VMA4	1.17e-08	7.27e-05	(1993) Isolation of vacuolar membrane H(+)-ATPase-deficient yeast mutants; the VMA5 and VMA4 genes are essential for assembly and activity of the vacuolar H(+)-ATPase.
+PMID	PMID:26063801	3	4	4932	YAP1,FET4,ROX1	YAP1,FET4,ROX1	4.67e-08	0.00027	(2015) Repression of the Low Affinity Iron Transporter Gene FET4: A NOVEL MECHANISM AGAINST CADMIUM TOXICITY ORCHESTRATED BY YAP1 VIA ROX1.
+PMID	PMID:34805795	4	18	4932	VMA2,VMA5,VMA6,VMA4	VMA2,VMA5,VMA6,VMA4	6.91e-08	0.00038	(2021) The fission yeast FLCNFNIP complex augments TORC1 repression or activation in response to amino acid (AA) availability.
+PMID	PMID:23047670	5	54	4932	VMA2,VMA5,STV1,VMA4,VMA11	VMA2,VMA5,STV1,VMA4,VMA11	1.24e-07	0.00059	(2012) A multi-omic map of the lipid-producing yeast Rhodosporidium toruloides.
+PMID	PMID:15751969	3	5	4932	VMA2,VMA5,VMA4	VMA2,VMA5,VMA4	1.17e-07	0.00059	(2005) Defined sites of interaction between subunits E (Vma4p), C (Vma5p), and G (Vma10p) within the stator structure of the vacuolar H+-ATPase.
+PMID	PMID:7514599	3	5	4932	VMA2,STV1,VMA4	VMA2,STV1,VMA4	1.17e-07	0.00059	(1994) STV1 gene encodes functional homologue of 95-kDa yeast vacuolar H(+)-ATPase subunit Vph1p.
+PMID	PMID:19917080	5	85	4932	VMA2,RAV1,VMA6,STV1,WHI2	VMA2,RAV1,VMA6,STV1,WHI2	1.23e-06	0.0057	(2009) A genome-wide deletion mutant screen identifies pathways affected by nickel sulfate in Saccharomyces cerevisiae.
+PMID	PMID:42026727	4	39	4932	VMA22,VMA6,VMA4,VMA11	VMA22,VMA6,VMA4,VMA11	1.8e-06	0.0079	(2026) The Lack of a COPII Cargo Receptor Erv14 Impacts Physiological Functions of the Vacuole in Saccharomyces cerevisiae.
+PMID	PMID:23826342	3	11	4932	VMA2,VMA6,VMA11	VMA2,VMA6,VMA11	1.91e-06	0.0081	(2013) Involvement of MoVMA11, a Putative Vacuolar ATPase c Subunit, in Vacuolar Acidification and Infection-Related Morphogenesis of Magnaporthe oryzae.
+PMID	PMID:9660861	3	13	4932	VMA22,VMA6,VMA11	VMA22,VMA6,VMA11	3.29e-06	0.0134	(1998) Assembly of the yeast vacuolar H+-ATPase occurs in the endoplasmic reticulum and requires a Vma12pVma22p assembly complex.
+PMID	PMID:26681516	5	114	4932	VMA2,VMA22,VMA5,VMA6,VMA11	VMA2,VMA22,VMA5,VMA6,VMA11	5.28e-06	0.0207	(2015) Genome-Wide Analysis of the TORC1 and Osmotic Stress Signaling Network in Saccharomyces cerevisiae.
+PMID	PMID:39456361	2	2	4932	VMA5,VMA4	VMA5,VMA4	5.51e-06	0.0208	(2024) Evaluation of Ability of Inactivated Biomasses of Lacticaseibacillus rhamnosus and Saccharomyces cerevisiae to Adsorb Aflatoxin B1 In Vitro.
+PMID	PMID:38419072	5	120	4932	VMA2,BUD27,VMA5,VMA11,ROX1	VMA2,BUD27,VMA5,VMA11,ROX1	6.8e-06	0.0248	(2024) Shared and more specific genetic determinants and pathways underlying yeast tolerance to acetic, butyric, and octanoic acids.
+PMID	PMID:42137370	3	17	4932	VMA2,VMA6,VMA4	VMA2,VMA6,VMA4	7.79e-06	0.0274	(2026) Differential effects of lysophospholipid headgroups, acyl chain length and saturation on vacuole acidification, Ca(2+) transport, membrane fluidity, and fusion.
+PMID	PMID:41520026	3	18	4932	VMA2,VMA5,FET4	VMA2,VMA5,FET4	9.33e-06	0.0308	(2026) Unlocking the Zn-enriching potential of industrial yeast strains-an experimental journey from metal analysis to proteomics.
+PMID	PMID:30647105	3	18	4932	VMA2,VMA6,VMA4	VMA2,VMA6,VMA4	9.33e-06	0.0308	(2019) Comparative Genomic Screen in Two Yeasts Reveals Conserved Pathways in the Response Network to Phenol Stress.
+PMID	PMID:39091794	3	19	4932	VMA2,RAV1,VMA5	VMA2,RAV1,VMA5	1.11e-05	0.0354	(2024) V-ATPase Disassembly at the Yeast Lysosome-Like Vacuole Is a Phenotypic Driver of Lysosome Dysfunction in Replicative Aging.
+PMID	PMID:39817304	3	20	4932	VMA2,RAV1,VMA5	VMA2,RAV1,VMA5	1.3e-05	0.0404	(2025) V-ATPase Disassembly at the Yeast Lysosome-Like Vacuole Is a Phenotypic Driver of Lysosome Dysfunction in Replicative Aging.
+PMID	PMID:36598799	2	3	4932	RAV1,STV1	RAV1,STV1	1.65e-05	0.0472	(2023) Chimeric a-subunit isoforms generate functional yeast V-ATPases with altered regulatory properties in vitro and in vivo.
+PMID	PMID:37389034	2	3	4932	VMA2,VMA4	VMA2,VMA4	1.65e-05	0.0472	(2022) Follicular lymphoma-associated mutations in the V-ATPase chaperone Vma21 activate autophagy by dysfunctional V-ATPase assembly.
+PMID	PMID:15356264	2	3	4932	VMA6,VMA11	VMA6,VMA11	1.65e-05	0.0472	(2004) Role of Vma21p in assembly and transport of the yeast vacuolar ATPase.
+PMID	PMID:19321002	4	68	4932	RAV1,STV1,FET4,WHI2	RAV1,STV1,FET4,WHI2	1.71e-05	0.0475	(2009) Novel insights into iron metabolism by integrating deletome and transcriptome analysis in an iron deficiency model of the yeast Saccharomyces cerevisiae.
+RCTM	SCE-74752	6	17	4932	VMA2,VMA5,VMA6,STV1,PKH2,VMA4	VMA2,VMA5,VMA6,STV1,PKH2,VMA4	8.53e-13	6.51e-10	Signaling by Insulin receptor
+RCTM	SCE-77387	5	14	4932	VMA2,VMA5,VMA6,STV1,VMA4	VMA2,VMA5,VMA6,STV1,VMA4	8.29e-11	2.11e-08	Insulin receptor recycling
+RCTM	SCE-917977	5	14	4932	VMA2,VMA5,VMA6,STV1,VMA4	VMA2,VMA5,VMA6,STV1,VMA4	8.29e-11	2.11e-08	Transferrin endocytosis and recycling
+RCTM	SCE-1222556	5	15	4932	VMA2,VMA5,VMA6,STV1,VMA4	VMA2,VMA5,VMA6,STV1,VMA4	1.24e-10	2.37e-08	ROS and RNS production in phagocytes
+RCTM	SCE-9639288	5	20	4932	VMA2,VMA5,VMA6,STV1,VMA4	VMA2,VMA5,VMA6,STV1,VMA4	6.36e-10	6.94e-08	Amino acids regulate mTORC1
+RCTM	SCE-8953897	6	168	4932	VMA2,VMA5,VMA6,STV1,PKH2,VMA4	VMA2,VMA5,VMA6,STV1,PKH2,VMA4	1.61e-06	0.00014	Cellular responses to stimuli
+RCTM	SCE-168249	6	225	4932	VMA2,VMA5,VMA6,STV1,PKH2,VMA4	VMA2,VMA5,VMA6,STV1,PKH2,VMA4	8.83e-06	0.00061	Innate Immune System
+NetworkNeighborAL	CL:6960	8	26	4932	VMA2,VMA22,RAV1,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,VMA22,RAV1,VMA5,VMA6,STV1,VMA4,VMA11	2.22e-16	3.3e-13	Cation-transporting ATPase complex, and Proton-transporting V-type ATPase complex assembly
+NetworkNeighborAL	CL:6885	9	67	4932	VMA2,VMA22,RAV1,VMA5,VMA6,STV1,PKH2,VMA4,VMA11	VMA2,VMA22,RAV1,VMA5,VMA6,STV1,PKH2,VMA4,VMA11	7.1e-15	4.02e-12	Mixed, incl. Amino acids regulate mTORC1, and Positive regulation of TOR signaling
+NetworkNeighborAL	CL:6963	7	20	4932	VMA2,RAV1,VMA5,VMA6,STV1,VMA4,VMA11	VMA2,RAV1,VMA5,VMA6,STV1,VMA4,VMA11	8.09e-15	4.02e-12	Cation-transporting ATPase complex
+NetworkNeighborAL	CL:6965	5	14	4932	VMA2,VMA5,VMA6,STV1,VMA11	VMA2,VMA5,VMA6,STV1,VMA11	8.29e-11	2.47e-08	Golgi lumen acidification
+NetworkNeighborAL	CL:6968	4	9	4932	VMA2,VMA5,VMA6,VMA11	VMA2,VMA5,VMA6,VMA11	2.88e-09	7.15e-07	Golgi lumen acidification
