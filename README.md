@@ -17,3 +17,23 @@ Bioinformatics pipeline, genotype verification, and variant/copy-number analysis
   - `vma5_S`: Pure **Chr XIII disomy** (1.87x relative to `WT`) without coding point mutations.
   - `vma11_S`: Mutations in **`WHI2`** (`p.Leu76fs`), **`APL5`** (`p.Asn229fs`), and **`CBP1`** (`p.Asp199Tyr`).
   - `vma22_S`: **Whole-genome diploidization (2n) with complex aneuploidy** (evolving from `vma22_DEL` with pre-existing Chr III disomy) plus **`BUD27`** (`p.Thr529Ile`).
+
+## Figures Overview (Fig. 1–6)
+
+### Fig. 1: CNV and Rescue Routes
+![Fig. 1: CNV and Rescue Routes](figures/fig1_cnv_and_rescue_routes.png)
+
+### Fig. 2: Suppressor Protein Domains
+![Fig. 2: Suppressor Protein Domains](figures/fig2_suppressor_protein_domains.png)
+
+### Fig. 3: Mitochondrial Rescue Network Enrichment
+![Fig. 3: Mitochondrial Rescue Network Enrichment](figures/fig3_mito_rescue_network_enrichment.png)
+
+### Fig. 4: Missense Conservation & AlphaFold
+![Fig. 4: Missense Conservation & AlphaFold](figures/fig4_missense_conservation_alphafold.png)
+
+### Fig. 5: Evolutionary Branching Tree
+![Fig. 5: Evolutionary Branching Tree](figures/fig5_evolutionary_branching_tree.png)
+
+### Fig. 6: mtDNA Copy Number and Integrity
+![Fig. 6: mtDNA Copy Number and Integrity](figures/fig6_mtdna_copy_number_and_integrity.png)
