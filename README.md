@@ -18,6 +18,17 @@ Bioinformatics pipeline, genotype verification, and variant/copy-number analysis
   - `vma11_S`: Mutations in **`WHI2`** (`p.Leu76fs`), **`APL5`** (`p.Asn229fs`), and **`CBP1`** (`p.Asp199Tyr`).
   - `vma22_S`: **Whole-genome diploidization (2n) with complex aneuploidy** (evolving from `vma22_DEL` with pre-existing Chr III disomy) plus **`BUD27`** (`p.Thr529Ile`).
 
+## Tiered Experimental Validation Strategy
+To match each suppressor mechanism to its appropriate molecular level (summarized in **Fig. 3**), downstream validation is divided into transcriptional and post-translational/complex assays:
+
+| Validation Tier | Assay Modality | Target Strains (`_DEL` & `_S`) | Readout Targets | Biological Focus |
+| :--- | :--- | :--- | :--- | :--- |
+| **Tier 1 (Transcriptional)** | **RT-qPCR** (normalized to *ACT1*) | `WT` (*hoΔ*), `vma2`, `vma4`, `vma5`, `vma6` | *FET4*, *HEM13* | Iron uptake (Chr XIII / *ROX1*) and heme biosynthesis (*ROX1* LoF) |
+| **Tier 1 (Transcriptional)** | **RT-qPCR** (normalized to *ACT1*) | `WT` (*hoΔ*), `vma11` | *ATG8*, *COB* | TORC1/autophagy stress readout and mtDNA *COB* transcript level |
+| **Tier 2 (Protein / Complex)** | **Western Blot / Proteomics** | Rho1/CWI & RAVE pathway lines | `BEM2`, `RAV1` | Downstream kinase signaling (`BEM2`) and RAVE complex assembly (`RAV1`) |
+
+- **Dual-Condition RT-qPCR Design**: Initial single-tube screen comparing **YPD overnight** (fermentative baseline; 5 mL in glass tubes, 30°C rotator) vs. **6-hour YPGly refresh** (respiratory shift; 1× wash at 3,000 × *g*, diluted 10× for `WT`, 5× for `_S`, and 2× for `_DEL`), with OD595 monitoring, mandatory DNase treatment, `-RT` controls for mtDNA *COB*, and technical triplicates (3×).
+
 ## Figures Overview (Fig. 1–6)
 
 ### Fig. 1: CNV and Rescue Routes
@@ -26,8 +37,10 @@ Bioinformatics pipeline, genotype verification, and variant/copy-number analysis
 ### Fig. 2: Suppressor Protein Domains
 ![Fig. 2: Suppressor Protein Domains](figures/fig2_suppressor_protein_domains.png)
 
-### Fig. 3: Mitochondrial Rescue Network Enrichment
-![Fig. 3: Mitochondrial Rescue Network Enrichment](figures/fig3_mito_rescue_network_enrichment.png)
+### Fig. 3: Suppressor Network, Functional Enrichment & Tiered Validation Strategy
+![Fig. 3: Suppressor Network, Functional Enrichment & Tiered Validation Strategy](figures/fig3_mito_rescue_network_enrichment.png)
+
+*BioGRID/STRING interaction topology integrating transcriptional readout nodes (`FET4`, `HEM13`, `ATG8`, `COB`; dashed teal halos for RT-qPCR) alongside protein/complex-level validation modules (`BEM2`, `RAV1`; dashed amber module for WB/proteomics) and hypergeometric pathway enrichment.*
 
 ### Fig. 4: Missense Conservation & AlphaFold
 ![Fig. 4: Missense Conservation & AlphaFold](figures/fig4_missense_conservation_alphafold.png)
